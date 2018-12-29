@@ -3,7 +3,7 @@ In order to make everything smooth and not too cumbersome we've combined many "s
 
 # Capabilities
 The components system allows us to implement very handy stuff like disabling certain "sub-checks" while keeping other parts of a check working. For example, if you wish to disable the `ka.ffd` component of the `KillAura` check, you add this component's name into `killaura.disabled_checks` list in config, like so:
-```
+```yaml
 killaura:
     ...
     disabled_checks:
@@ -12,6 +12,8 @@ killaura:
 
 # Available components
 The best way to see what you want to toggle is to look at Reflex's verbose messages. They all contain a `comp: NAME` part close to the end of them, where `NAME` is the name of the component that caused the flag. Here we'll also provide the full list of components Reflex has, with some short information regarding each of them. The `[LEGACY]` tag means that the component is outdated and will be removed in future.
+
+_This list is based on release **10.8-1U**. Newer versions' lists may differ._
 ## Combat
 ### AntiKnockback
 **`vel.vtl`** — Checks vertical velocity.
@@ -62,6 +64,7 @@ The best way to see what you want to toggle is to look at Reflex's verbose messa
 ## Movement
 ### InvActions
 **`invact.mov`** — Restricts movement with open inventory.
+
 _NOTE: this check contains some more components. The others are listed in section "Player"._
 
 
