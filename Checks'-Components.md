@@ -13,10 +13,19 @@ killaura:
 # Available components
 The best way to see what you want to toggle is to look at Reflex's verbose messages. They all contain a `comp: NAME` part close to the end of them, where `NAME` is the name of the component that caused the flag. Here we'll also provide the full list of components Reflex has, with some short information regarding each of them. The `[LEGACY]` tag means that the component is outdated and will be removed in future.
 
-_This list is based on release **10.8-1U**. Newer versions' lists may differ._
+_This list is based on release **10.9-1U**. Other versions' lists may differ._
+
+For more detailed info about what each component does and how it works, see [Reflex advanced configuration file](https://github.com/MeGysssTaa/ReflexIssueTracker/blob/master/advcfg.yml).
+
 ## Combat
 ### AntiKnockback
-**`vel.vtl`** — Checks vertical velocity.
+**`vel.act`** — Checks horizontal velocity by knocking players back for a tiny random distance when they have any inventories open.
+
+**`vel.adr`** — Restricts midair movement direction changes.
+
+**`vel.hrz`** — Checks horizontal velocity in combat.
+
+**`vel.vtl`** — Checks vertical velocity in combat.
 
 
 ### KillAura
@@ -66,6 +75,11 @@ _This list is based on release **10.8-1U**. Newer versions' lists may differ._
 **`invact.mov`** — Restricts movement with open inventory.
 
 _NOTE: this check contains some more components. The others are listed in section "Player"._
+
+
+
+### VehicleMove
+**`vehmv.boat`** — Monitors players' movement in vehicles, detects hacks such as BoatFly and BoatSpeed.
 
 
 
