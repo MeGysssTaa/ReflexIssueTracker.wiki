@@ -67,8 +67,9 @@ Reflex fires several Bukkit events in different situations, for example, when a 
 Called upon Reflex's **complete** startup (including NN data load and preparation finished and Cloud connection established, if enabled). Should be used by Reflex hooks to retrieve an instance of `ReflexAPI`.
 
 
-### Methods:
+#### Methods:
 `String getVersion()` - Returns Reflex plugin version.
+
 `int getApiVersion()` - Returns Reflex API version of the running Reflex JAR.
 
 
@@ -79,10 +80,15 @@ Called upon Reflex's **complete** startup (including NN data load and preparatio
 Called when **any check runs, __no matter the result__**. This means that the event is not only called when a player fails a check but when they pass one as well.
 
 
-### Methods:
+#### Methods:
 `Player getPlayer()` - Returns the player checked.
+
 `Cheat getCheat()` - Returns the check ran.
+
 `String getViolationId()` - Returns the ID of this **check**, even if it is passed (named "violation" for historical reasons).
-`CheckResult getResult()` - Retuns the result of this check.
+
+`CheckResult getResult()` - Returns the result of this check.
+
 `void setCancelled(boolean cancel)` - Set whether this event should be cancelled or not. If `true`, Reflex will revert player's number of violations on this check, abort any violation-related "things" and will not print any verbose/logs related to this particular check. **@see isCancelled().**
+
 `boolean isCancelled()` - Returns whether this event should be cancelled. **@see setCancelled(...).**
