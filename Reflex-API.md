@@ -212,9 +212,33 @@ which transforms the given check name String to make it match the name in of its
 
 `String getClientLocale(Player player)` - Returns Minecraft client locale of the specified player (for example, `en_gb`, `ru_ru`, `ja_jp`, etc.). | See https://minecraft.gamepedia.com/Language for details.
 
-`int getProtocolVersion(Player player)` - Returns **first base release (e.g. 1.8x, 1.9x even for 1.8.8 or 1.9/1.9.1/1.9.2...)** Minecraft client protocol version of the specified player. Reflex will ask ViaVersion or ProtocolSupport about that if either is installed or will return the protocol version of your server otherwise. **Again, ** this method does **not** care about subversions. No matter if a player joins with 1.12, 1.12.1 or 1.12.2, this method will return the protocol version for version **1.12**. Do **not** use this method if you want exact protocol version numbers. | See https://wiki.vg/Protocol_version_numbers for details.
+`int getProtocolVersion(Player player)` - Returns **first base release (e.g. 1.8x, 1.9x even for 1.8.8 or 1.9/1.9.1/1.9.2...)** Minecraft client protocol version of the specified player. Reflex will ask ViaVersion or ProtocolSupport about that if either is installed or will return the protocol version of your server otherwise. **Again**, this method does **not** care about subversions. No matter if a player joins with 1.12, 1.12.1 or 1.12.2, this method will return the protocol version for version **1.12**. Do **not** use this method if you want exact protocol version numbers. | See https://wiki.vg/Protocol_version_numbers for details.
 
 `int getLagPoints(Player player)` - Returns the number of lag points computed by Reflex for the specified player. **@see getLagStatus(...).** | See https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Lag-Accounting for details.
 
 `String getLagStatus(Player player)` - Returns the lag status name (e.g. `"MINOR_LAG"`) computed by Reflex for the specified player. **@see getLagPoints(...).** | See https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Lag-Accounting for details.
+
+`int getViolations(Player player, Cheat cheat)` - Returns the number of violations of the specified player on the specified check at the moment. Guaranteed to be greater than or equal to zero. **@see setViolations(...).**
+
+`ReflexAPI setViolations(Player player, Cheat cheat, int violations)` - Set the number of violations of the specified player on the specified check. Negative `violations` values are treated as zero. **@see getViolations(...).**
+
+`BanInfo getBanInfo(Player player)` - Returns ban **("/reflex ban")** information of the specified player as a `BanInfo` object.
+
+`ReflexAPI unbanPlayer(Player player)` - Unbans the specified player previously banned using Reflex **("/reflex ban")**.
+
+`ReflexAPI banPlayer(Player player, String message, long banTime, TimeUnit timeUnit)` - Ban the specified player using Reflex **(like "/reflex ban")** with the specified ban message (aka ban reason) for the specified period of time. `banTime` is measured in the specified `timeUnit` unit. `message` may contain color codes and newline characters. Color codes like `&3` are not guaranteed to be translated, use `§3` or `ChatColor#translateAlternateColorCodes(...)` for that.
+
+`boolean isPlayerBanned(Player player)` - Returns whether the specified player is banned using Reflex **(e.g. with "/reflex ban")**.
+
+`int getBanCount()` - Returns the number of players banned using Reflex **(e.g. with "/reflex ban")** in total.
+
+`int getBanCountIn(TimeUnit unit, long time)` - Returns the number of players banned using Reflex **(e.g. with "/reflex ban")** recently. "Recently" is defined by the specified max time offset. `time` is measured in `unit` unit. For example, `getBanCountIn(TimeUnit.DAYS, 7)` returns the number of players banned last week.
+
+`BanImpl getBanImpl()` - Returns the instance of `BanImpl` currently used by Reflex.
+
+`DatabaseClient getDBClient()` - Returns the instance of `DatabaseClient` currently used by Reflex.
+
+`DailyLogFilePublisher getLogImpl()` - Returns the instance of `DailyLogFilePublisher` currently used by Reflex.
+
+`DataImpl getDataImpl()` - Returns the instance of `DataImpl` currently used by Reflex.
 
