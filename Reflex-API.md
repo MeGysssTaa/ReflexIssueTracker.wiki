@@ -178,7 +178,7 @@ which transforms the given check name String to make it match the name in of its
 
 
 # ReflexAPI - get in touch with Reflex from anywhere
-Please follow the instructions listed under the "Getting started" section in order to get an instance of `ReflexAPI` and feel free to proceed after done.
+**Please follow the instructions listed under the "Getting started" section in order to get an instance of `ReflexAPI` and feel free to proceed after done.**
 
 
 `String memoryDump()` - Returns a Reflex memory dump string similar to ones created with the `/reflex dump` command.
