@@ -153,4 +153,23 @@ Objects of this type are returned by the `getResult()` method of `ReflexCheckEve
 
 `boolean isCheckPassed()` - The opposite to `isCheckFailed()`, returns whether this check is passed or not. A check is considered passed if the violationsMod number is less than or equal to zero, i.e. the number of player's violations is either reduced or kept as is. **@see isCheckFailed().**
 
-`boolean shouldCancel()` - Returns whether this check should cancel the player's action it corresponds to, for example if a player is hitting too far and their hits should be cancelled (or they should be given an attack penalty for a period of time). **Guaranteed** to return `false` if the check's `silent` configuration option is set to `true`, i.e. the check should not cancel any suspicious actions.
+`boolean shouldCancel()` - Returns whether this check should cancel the player's action it corresponds to, for example, if a player is hitting too far and their hits should be cancelled (or they should be given an attack penalty for a period of time). **Guaranteed** to return `false` if the check's `silent` configuration option is set to `true`, i.e. the check should not cancel any suspicious actions.
+
+
+
+
+# Enum Cheat
+The enum `Cheat` contains **all** checks Reflex has now **or may have in the future**. It is important to note that some of the fields in this enum correspond to **are only planned, currently unreleased** checks and should not be touched (for example, `Cheat.Speed`). Such checks may be removed at any time.
+
+
+The enum does not list [checks' components (subchecks)](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Checks'-Components), but **the core checks**, for example, `Cheat.KillAura`. It can be used, for example, to toggle certain checks wholly without any configuration changes, right at runtime.
+
+
+The `Cheat` enum also provides a (maybe) useful method:
+
+`String correctName(String cheat)`,
+
+which transforms the given check name String to make it match the name in of its `Cheat` enum. For example, `correctName("killaura")` → `"KillAura"`. A `NoSuchElementException` is thrown in case there is no such check with the name entered, for example, when calling `correctName("sjkgasjsadfa")`.
+
+
+**P.S.:** we are aware that enums should be named `LIKE_THIS` and not `LikeThis`, but there were some specific reasons for us to choose our current naming in the past, and since then we just kept it as is.
