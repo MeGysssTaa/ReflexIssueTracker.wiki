@@ -42,7 +42,8 @@ public class ReflexListener implements Listener {
                                 "hooked into Reflex API version " + RAPI_VERSION);
         } else {
             MyReflexHook.getInstance().getLogger().warn(String.format("Incompatible Reflex API! " + 
-                                "The plugin is designed to work with version %s, but the server is running Reflex with version %s"));
+                                "The plugin is designed to work with version %s, but the server " +
+                                "is running Reflex with version %s", RAPI_VERSION, e.getApiVersion()));
             Bukkit.getPluginManager().disablePlugin(MyReflexHook.getInstance());
         }
     }
