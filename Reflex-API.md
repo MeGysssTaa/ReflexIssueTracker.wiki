@@ -173,3 +173,16 @@ which transforms the given check name String to make it match the name in of its
 
 
 **P.S.:** we are aware that enums should be named `LIKE_THIS` and not `LikeThis`, but there were some specific reasons for us to choose our current naming in the past, and since then we just kept it as is.
+
+
+
+
+# ReflexAPI - get in touch with Reflex from anywhere
+Please follow the instructions listed under the "Getting started" section in order to get an instance of `ReflexAPI` and feel free to proceed after done.
+
+
+`String memoryDump()` - Returns a Reflex memory dump string similar to ones created with the `/reflex dump` command.
+
+`long[] getMemory()` - Returns current server memory usage. It is a `long` array with a **guaranteed** length of `3`: *the maximum amount of memory that the Java virtual machine will attempt to use* at index `0`, *the total amount of memory in the Java virtual machine* at index `1`, and *the amount of free memory in the Java Virtual Machine* at index `2`. All values are measured in **bytes**.
+
+`long getMemoryUsedEstimate()` - Returns the estimated number of bytes Reflex is using in some of its most heavy/unsafe places. Calculated by serializing all the objects in memory and getting their post-serialization byte array lengths. **This method itsef does not calculate anything.** Instead, it returns the last value calculated with the `/reflex dump` command. If the command was never called, this method will return `0`.
