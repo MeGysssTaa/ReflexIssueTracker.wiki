@@ -133,3 +133,24 @@ The event could be used as a "smarter" replacement for Reflex's built-in heurist
 `String getSnapshotID()` - Returns the ID of this heuristic check. The ID is same as the one shown in verbose messages related to this particular analysis. **There is no strictly defined format for snapshot IDs - we may change it any time without prior notice.**
 
 `byte[] getBody()` - The recorded and analyzed combat behavior model presented as a byte array **of undefined length, i.e. different events may produce bodies of different size, there is no constant array length**. Can be saved to a file or transferred through a network, for example.
+
+
+
+
+# CheckResult
+Objects of this type are returned by the `getResult()` method of `ReflexCheckEvent`. Check results can be used to construct verbose messages, retrieve the number of violations added or subtracted and more.
+
+
+#### Methods
+#### (other methods present in the class but not documented here take no effect for external plugins and should not be used)
+`int getViolationsMod()` - Returns the number of violations that will be added to the player after check. If the value is negative (e.g. `-3`), then this means that player's violations number will be reduced (**the check is guaranteed to be passed in that case**).
+
+`List<String> getTags()` - Returns the list of all tags assigned to this particular check by all components. This does not include server TPS, player ping, player lag status, and player lag points number. Example: `["hitbox (period)", "recent suspicions: 9"]`.
+
+`boolean hasTag(String tag)` - Returns **true** one of the check tags equals to the specified string, **false** otherwise. **@see getTags().**
+
+`boolean isCheckFailed()` - Returns whether this check is failed or not. A check is considered failed if the violationsMod number is greater than zero, i.e. there are some violations added. **@see isCheckPassed().**
+
+`boolean isCheckPassed()` - The opposite to `isCheckFailed()`, returns whether this check is passed or not. A check is considered passed if the violationsMod number is less than or equal to zero, i.e. the number of player's violations is either reduced or kept as is. **@see isCheckFailed().**
+
+`boolean shouldCancel()` - Returns whether this check should cancel the player's action it corresponds to, for example if a player is hitting too far and their hits should be cancelled (or they should be given an attack penalty for a period of time). **Guaranteed** to return `false` if the check's `silent` configuration option is set to `true`, i.e. the check should not cancel any suspicious actions.
