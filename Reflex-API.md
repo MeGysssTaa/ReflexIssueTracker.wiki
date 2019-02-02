@@ -1,3 +1,8 @@
+_-- This documentation is written for Reflex public API version **5** --_
+
+_-- [『 Click to view API changelogs 』](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-API-Changelogs) --_
+
+
 # Introduction
 There are often situations when one may want to somehow interact with an application they haven't got access to the source code of through their own one. The best way to do that is to use the **API (Application Programming Interface)** of that desired application. **Reflex** has also got a comprehensive API to enable people to create comprehensive addons of any kind. 
 
@@ -43,7 +48,7 @@ will not compile. Instead, the API is bound to a **one single instance** that is
 In order to get the main and **the only working** `ReflexAPI` instance, you should listen for a `ReflexLoadEvent` (a regular Bukkit event, handled just like any other events, for example, like `PlayerJoinEvent`), and in it, assign your class field which you created somewhere before using `ReflexAPIProvider#getAPI()`.
 
 
-We hold our API version separate from plugin version. You can retrieve it in many ways, for example, from a public static field `API_VERSION` in class `ReflexAPI`. The API version is only changed when there are either a) backward-incompatible changes made, or b) massive changes (even backward compatible) or new features added. If you don't want to face unexpected and sometimes difficult to debug ("phantom") bugs/issues, we heavily recommend you to **bind your plugin to a single Reflex API version**, and shut down forcefully throwing a warning in case of API versions mismatch. That is, if you're creating your plugin for Reflex API version, say, `5`, you should make your plugin **fail to start with an error** (or disable Reflex hooks with a warning) if it finds out the server is running Reflex with API version, say, `6`. And when you find out your plugin is bound to an outdated API version (in case of an update), you should check the changelog, find out what's changed in the new API version, and update your plugin.
+We hold our API version separate from plugin version. You can retrieve it in many ways, for example, from a public static field `API_VERSION` in class `ReflexAPI`. The API version is only changed when there are either a) backward-incompatible changes made, or b) massive changes (even backward compatible) or new features added. If you don't want to face unexpected and sometimes difficult to debug ("phantom") bugs/issues, we heavily recommend you to **bind your plugin to a single Reflex API version**, and shut down forcefully throwing a warning in case of API versions mismatch. That is, if you're creating your plugin for Reflex API version, say, `5`, you should make your plugin **fail to start with an error** (or disable Reflex hooks with a warning) if it finds out the server is running Reflex with API version, say, `6`. And when you find out your plugin is bound to an outdated API version (in case of an update), you should [check the changelogs](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-API-Changelogs), find out what's changed in the new API version, and update your plugin.
 
 
 An example of a good Reflex hook may look as follows:
