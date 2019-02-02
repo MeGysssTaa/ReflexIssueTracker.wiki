@@ -7,6 +7,17 @@ There are often situations when one may want to somehow interact with an applica
 
 
 
+# Important notes
+Everywhere in this chapter, we assume that:
+```
+Player is org.bukkit.entity.Player
+String/Integer/... are from java.lang.[...]
+All Reflex-related classes/enums/interfaces are from rip.reflex.api.[...]
+```
+
+
+
+
 # Getting started
 The API of Reflex is **not static**. This means that code like this:
 ```java
