@@ -89,6 +89,27 @@ Called when **any check runs, __no matter the result__**. This means that the ev
 
 `CheckResult getResult()` - Returns the result of this check.
 
-`void setCancelled(boolean cancel)` - Set whether this event should be cancelled or not. If `true`, Reflex will revert player's number of violations on this check, abort any violation-related "things" and will not print any verbose/logs related to this particular check. **@see isCancelled().**
+`void setCancelled(boolean cancel)` - Set whether this event should be cancelled or not. If `true`, Reflex will revert player's number of violations on this check, abort any violation-related "things", will not print any verbose/logs related to this particular check and will not execute any commands or call command events if this is a violation. **@see isCancelled().**
+
+`boolean isCancelled()` - Returns whether this event should be cancelled. **@see setCancelled(...).**
+
+
+## ReflexCommandEvent
+`extends Event implements Cancellable`
+
+
+Called when a player fails a check and reaches one of the numbers of violations listed in this check's `actions` configuration, or, simply, when Reflex is about to execute a command against a possible cheater. A `ReflexCheckEvent` with same **check ID** is **always guaranteed** to be called before this method. If the check event corresponding to this command event was cancelled, then this event will not be called.
+
+
+#### Methods
+`Player getPlayer()` - Returns the player command is executed against.
+
+`Cheat getCheat()` - Returns the check failed.
+
+`String getViolationId()` - Returns the ID of this **check**, same as in the corresponding preceding ReflexCheckEvent.
+
+`String getCommand()` - Returns the command from this check's `actions` configuration that Reflex wanted to execute against this player. The command is always guaranteed to correspond to a violation level less than or equal to the violation level of this player on this check after this violation.
+
+`void setCancelled(boolean cancel)` - Set whether this event should be cancelled or not. If `true`, Reflex will not send this command. The violation itself will not be affected.
 
 `boolean isCancelled()` - Returns whether this event should be cancelled. **@see setCancelled(...).**
