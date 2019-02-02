@@ -242,3 +242,34 @@ which transforms the given check name String to make it match the name in of its
 
 `DataImpl getDataImpl()` - Returns the instance of `DataImpl` currently used by Reflex.
 
+`boolean isCheckEnabled(Cheat c)` - Returns whether the specified check is enabled or not. May throw a `RuntimeException` if the specified check is not loaded (for example, the if it was initially disabled in config or if an invalid `Cheat` enum was passed).
+
+`ReflexAPI enableCheck(Cheat c)` - Enables the specified check if it is loaded but disabled. May throw a `RuntimeException` if the specified check is not loaded (for example, the if it was initially disabled in config or if an invalid `Cheat` enum was passed).
+
+`ReflexAPI disableCheck(Cheat c)` - Disables the specified check if it is loaded and enabled. May throw a `RuntimeException` if the specified check is not loaded (for example, the if it was initially disabled in config or if an invalid `Cheat` enum was passed).
+
+`ReflexAPI toggleCheck(Cheat c)` - Enables the specified check if it is loaded but disabled **or** disables it if it is loaded and enabled. May throw a `RuntimeException` if the specified check is not loaded (for example, the if it was initially disabled in config or if an invalid `Cheat` enum was passed).
+
+`ReflexAPI enableComponent(String name)` - Enables the specified component. Takes no effect if the core check of the component is disabled. | See https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Checks'-Components for details.
+
+`ReflexAPI disableComponent(String name)` - Disables the specified component. Takes no effect if the core check of the component is disabled. | See https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Checks'-Components for details.
+
+`boolean isComponentEnabled(String name)` - Returns whether the specified component is enabled or not. **May return `true` even if the core check of the component is disabled,** as it works by basically doing `return !isComponentDisabled(name)`. **@see isComponentDisabled(...).** | See https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Checks'-Components for details.
+
+`boolean isComponentDisabled(String name)` - Returns whether the specified component is disabled or not. `true` is returned **if and only if** the specified component name is either in the check's `disabled_checks` list or has been disabled using `disableComponent(name)`. Even if the core check of the component (e.g. AntiKnockback) is wholly disabled, this method may return `false` if the specified component itself is not disabled explicitly. **@see isComponentEnabled(...).** | See https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Checks'-Components for details.
+
+`ReflexAPI reset(Player p)` - Perform hard and complete Reflex data reset of the specified player. Reflex will treat the player as "just joined" after that. Same as running "/reflex reset".
+
+`ReflexAPI reloadConfig()` - Reload Reflex config.yml and advcfg.yml, update themes (if necessary) and do some other reload magic. Same as running "/reflex reload".
+
+`ReflexAPI reloadPermissionCaches()` - Clear all Reflex player permissions caches.
+
+`ReflexAPI reloadTheme()` - Update themes (if neccessary) and reload the current one.
+
+`ReflexAPI reloadAll()` - Reload everything (or nearly everything) possible, including configurations, themes, and caches.
+
+`String translateThemeString(String key)` - Returns the appropriate translation from the current theme of the specified key, if present, or the key itself otherwise. For example, having the `ModernBlue_JA` (Japanese default) theme active and calling `translateThemeString("noPermissions")` will return `"あなたは弱すぎます！もっと力がいります"`. Calling `translateThemeString("Some Invalid Key")` will return `"Some Invalid Key"`.
+
+`String translateAndFormat(String key)` - Translates the specified key using the current theme, performs some sort of formatting (like colors and newlines) and adds Reflex's prefix (also from the current theme) to it, then returns the result. **@see translateThemeString(...).**
+
+
