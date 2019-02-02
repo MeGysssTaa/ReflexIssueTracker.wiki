@@ -85,7 +85,7 @@ Called when **any check runs, __no matter the result__**. This means that the ev
 
 `Cheat getCheat()` - Returns the check ran.
 
-`String getViolationId()` - Returns the ID of this **check**, even if it is passed (named "violation" for historical reasons).
+`String getViolationId()` - Returns the ID of this **check**, even if it is passed (named "violation" for historical reasons). Format (RegEx): `^#[0-9A-Z]{8}$`, i.e. 8 randomly generated chars (either digits from 0 to 9 or uppercase latin letters) with a preceding `#` symbol.
 
 `CheckResult getResult()` - Returns the result of this check.
 
@@ -106,10 +106,30 @@ Called when a player fails a check and reaches one of the numbers of violations 
 
 `Cheat getCheat()` - Returns the check failed.
 
-`String getViolationId()` - Returns the ID of this **check**, same as in the corresponding preceding ReflexCheckEvent.
+`String getViolationId()` - Returns the ID of this **check**, same as in the corresponding preceding ReflexCheckEvent. Format (RegEx): `^#[0-9A-Z]{8}$`, i.e. 8 randomly generated chars (either digits from 0 to 9 or uppercase latin letters) with a preceding `#` symbol.
 
 `String getCommand()` - Returns the command from this check's `actions` configuration that Reflex wanted to execute against this player. The command is always guaranteed to correspond to a violation level less than or equal to the violation level of this player on this check after this violation.
 
 `void setCancelled(boolean cancel)` - Set whether this event should be cancelled or not. If `true`, Reflex will not send this command. The violation itself will not be affected.
 
 `boolean isCancelled()` - Returns whether this event should be cancelled. **@see setCancelled(...).**
+
+
+## ReflexHeurSnapshotEvent
+### (for ~~really desperate~~ advanced users)
+`extends Event`
+
+
+This event is called when **(1)** Reflex finishes gathering a player's combat behavior model and wants to save/share it after passing it to cloud or neural network for analysis and **(2)** if the `killaura.debug_heuristics` option is set to either `1` (API only), `2` (all), `3` (legit only) or `4` (cheats only).
+
+The event could be used as a "smarter" replacement for Reflex's built-in heuristics debugging mechanism to enable, for example, specific player whitelists and more.
+
+
+#### Methods
+`Player getPlayer()` - Returns the player whose combat behavior model this event cares.
+
+`boolean isLegit()` - Returns whether this combat behavior model was classified as legitimate or not.
+
+`String getSnapshotID()` - Returns the ID of this heuristic check. The ID is same as the one shown in verbose messages related to this particular analysis. **There is no strictly defined format for snapshot IDs - we may change it any time without prior notice.**
+
+`byte[] getBody()` - The recorded and analyzed combat behavior model presented as a byte array **of undefined length, i.e. different events may produce bodies of different size, there is no constant array length**. Can be saved to a file or transferred through a network, for example.
