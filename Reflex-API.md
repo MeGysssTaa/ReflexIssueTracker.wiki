@@ -287,3 +287,109 @@ which transforms the given check name String to make it match the name in of its
 `int cloudProtocolVersion()` - Returns Reflex Cloud protocol version the currently installed Reflex plugin JAR cares.
 
 `String getReflexPrefix()` - Returns Reflex's prefix from the currently active theme.
+
+
+
+
+# BanInfo
+Objects of type `BanInfo` care information of/for Reflex bans (e.g. "/reflex ban" or ReflexAPI bans). 
+
+
+#### Methods
+`String getMessage()` - Returns the string that is displayed to a player as kick (login denial) reason/message if they are banned using Reflex.
+
+`long getBanTime()` - For how long is the player banned (in milliseconds). **Special cases:** `-1` indicates that the player is banned permanently; `0` indicates that the player is not banned.
+
+
+
+
+# ReflexPlayerData
+Objects of type `ReflexPlayerData` care basically all Reflex player data that can be safely serialized and transferred from player to player, saved to a file or a database or sent through a network. While you cannot do anything with these objects, Reflex can. You should only use them for copying/saving/transferring players' data, for example, from server to server (**@see getReflexData(...)** above in section "ReflexAPI").
+
+
+## How-to
+Although there is already plenty of questions on StackOverflow and other places and tutorials about data serialization, we still decided to leave a simple utility for that here to save you some time if you are new to data manipulation in Java.
+
+**NOTE:** this util does not perform any sort of compression. Google a bit if you want one.
+
+```java
+    public static byte[] ser(Object obj) {
+        if (obj == null)
+            return new byte[0];
+
+        try {
+            ByteArrayOutputStream baos = new ByteArrayOutputStream();
+            ObjectOutputStream oos = new ObjectOutputStream(baos);
+
+            oos.writeObject(obj);
+            oos.close();
+
+            byte[] bytes = baos.toByteArray();
+            baos.close();
+
+            return bytes;
+        } catch (Exception ex) {
+            throw new RuntimeException("failed to serialize " + obj.getClass().getName(), ex);
+        }
+    }
+
+    public static Object deser(byte[] bytes) {
+        if ((bytes == null) || (bytes.length == 0))
+            return null;
+
+        try {
+            ByteArrayInputStream bain = new ByteArrayInputStream(bytes);
+            ObjectInputStream ois = new ObjectInputStream(bain);
+
+            Object obj = ois.readObject();
+
+            bain.close();
+            ois.close();
+
+            return obj;
+        } catch (Exception ex) {
+            throw new RuntimeException("failed to deserialize " + bytes.length + " bytes", ex);
+        }
+    }
+```
+
+
+Then you can do something like this (example data transfer between two (for example, SkyWars) servers):
+```java
+/**
+ * WARNING: we do not pretend this to be a perfect or even a good example.
+ *          It is just a WAY OF using ReflexPlayerData.
+ *          We recommend storing the data in a database instead, and moreover,
+ *          we also recommend you compressing it.
+ */
+
+// ... SERVER ONE ...
+// (for example, before player quit)
+ReflexPlayerData data = reflexApi.getPlayerData(player);
+byte[] bytes = ser(data);
+
+File dataFile = new File("reflex-data/" + player.getName() + ".dat");
+
+if (dataFile.exists())
+    dataFile.delete();
+
+Files.write(dataFile.toPath(), bytes);
+System.out.println("Saved ReflexPlayerData of " + player.getName());
+
+
+
+
+// ... SERVER TWO ...
+// (for example, on player join)
+File dataFile = new File("reflex-data/" + player.getName() + ".dat");
+
+if (dataFile.exists()) {
+    byte[] bytes = Files.readAllBytes(dataFile.toPath());
+    ReflexPlayerData data = (ReflexPlayerData) deser(bytes);
+
+    reflexApi.setPlayerData(player, data);
+    System.out.println("Loaded ReflexPlayerData of " + player.getName());
+
+    dataFile.delete();
+}
+```
