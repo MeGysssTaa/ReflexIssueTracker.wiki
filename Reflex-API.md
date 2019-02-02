@@ -181,8 +181,40 @@ which transforms the given check name String to make it match the name in of its
 **Please follow the instructions listed under the "Getting started" section in order to get an instance of `ReflexAPI` and feel free to proceed after done.**
 
 
+**__NOTE__**: all methods that return `ReflexAPI` return the Reflex API instance itself back *(convenience self-returning methods)*.
+
+
 `String memoryDump()` - Returns a Reflex memory dump string similar to ones created with the `/reflex dump` command.
 
 `long[] getMemory()` - Returns current server memory usage. It is a `long` array with a **guaranteed** length of `3`: *the maximum amount of memory that the Java virtual machine will attempt to use* at index `0`, *the total amount of memory in the Java virtual machine* at index `1`, and *the amount of free memory in the Java Virtual Machine* at index `2`. All values are measured in **bytes**.
 
-`long getMemoryUsedEstimate()` - Returns the estimated number of bytes Reflex is using in some of its most heavy/unsafe places. Calculated by serializing all the objects in memory and getting their post-serialization byte array lengths. **This method itsef does not calculate anything.** Instead, it returns the last value calculated with the `/reflex dump` command. If the command was never called, this method will return `0`.
+`long getMemoryUsedEstimate()` - Returns the estimated number of bytes Reflex is using in some of its most heavy/unsafe places. Calculated by serializing all the objects in memory and getting their post-serialization byte array lengths. **This method itself does not calculate anything.** Instead, it returns the last value calculated with the `/reflex dump` command. If the command was never used, this method will return `0`.
+
+`ReflexAPI allowHacking(Player p, Cheat cheat, boolean allow)` - Allow (if `allow=true`) or disallow (if `allow=false`) the specified player to bypass the given check. A player is considered formally "bypassing" a check if they are fully ignored by the check. **@see canBypass(...).**
+
+`boolean canBypass(Player p, Cheat cheat)` - Returns whether the specified player is allowed to bypass the specified check formally. **@see allowHacking(...).**
+
+`ReflexAPI transferViolations(Player from, Player to)` - Transfer Reflex violation level numbers from player `from` to player `to`.
+
+`ReflexAPI transferHeuristicsData(Player from, Player to)` - Transfer the currently recorded combat behavior data (NN model) from player `from` to player `to`.
+
+`ReflexAPI transfer(Player from, Player to)` - Transfer violations and heuristics data from player `from` to player `to`. This is a convenience method that simply combines several other transfer methods. **@see transferViolations(...) and transferHeuristicsData(...).**
+
+`ReflexPlayerData getPlayerData(Player p)` - Retrieve a data object containing basically all the data that could be safely transferred as bytes, including violations and heuristics data. This could be very handy for very short minigames where Reflex is unable to record enough data for checking. For example, a player joins SkyWars Game #1. Spends a few seconds in combat in total, then dies. Not enough data collected. But here, you could save this data somewhere for further use (by serializing the `ReflexPlayerData` object and saving it to, say, a database). Then that player joins SkyWars Game #2. You get the previously saved data, deserialize it back to a `ReflexPlayerData` object and assign it to the player. Then they go PvP again for a few seconds, which's basically `Old Data + New Data = Enough Data`. A player is then greatly and fully checked, just like it should be in longer game modes. **@see setPlayerData(...).**
+
+`ReflexAPI setPlayerData(Player p, ReflexPlayerData data)` - Assign the specified Reflex player data object to the specified player. **@see getPlayerData(...).**
+
+`double getTps()` - Returns server's TPS according to Reflex. **WARNING: Reflex's TPS meter is currently disabled for an unknown period of time. This method always returns `20.0`**.
+
+`int getPing(Player player)` - Returns ping in milliseconds of the specified player (computed by **client**, and therefore **can be spoofed, for example, with PingSpoof cheats**). Refer to lag points and lag status information provided by other Reflex API methods if you want to create some custom lag accounting instead. **@see getLagPoints(...) and getLagStatus(...).**
+
+`String getMCBrand(Player player)` - Returns the `MC|Brand` parameter value of the specified player. **NOTE:** the client brand parameter is set by client, and can easily be spoofed. Usually, however, it is something like `"FML"` or `"Forge"` for Forge clients and `"Vanilla"` for everything else (including hacked clients).
+
+`String getClientLocale(Player player)` - Returns Minecraft client locale of the specified player (for example, `en_gb`, `ru_ru`, `ja_jp`, etc.). | See https://minecraft.gamepedia.com/Language for details.
+
+`int getProtocolVersion(Player player)` - Returns **first base release (e.g. 1.8x, 1.9x even for 1.8.8 or 1.9/1.9.1/1.9.2...)** Minecraft client protocol version of the specified player. Reflex will ask ViaVersion or ProtocolSupport about that if either is installed or will return the protocol version of your server otherwise. **Again, ** this method does **not** care about subversions. No matter if a player joins with 1.12, 1.12.1 or 1.12.2, this method will return the protocol version for version **1.12**. Do **not** use this method if you want exact protocol version numbers. | See https://wiki.vg/Protocol_version_numbers for details.
+
+`int getLagPoints(Player player)` - Returns the number of lag points computed by Reflex for the specified player. **@see getLagStatus(...).** | See https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Lag-Accounting for details.
+
+`String getLagStatus(Player player)` - Returns the lag status name (e.g. `"MINOR_LAG"`) computed by Reflex for the specified player. **@see getLagPoints(...).** | See https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Lag-Accounting for details.
+
