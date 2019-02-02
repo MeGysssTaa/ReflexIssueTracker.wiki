@@ -7,6 +7,20 @@ There are often situations when one may want to somehow interact with an applica
 
 
 
+# Download
+You can always download the latest version of **Reflex API** JAR from https://g.reflex.rip/api
+
+
+
+
+# Maven
+We haven't got a public Maven repository at the moment. *Maybe* we'll get one in the future.
+
+For now, please download [the ordinary API JAR](https://g.reflex.rip/api) and install it manually into your local Maven repository as per instructions here: https://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html
+
+
+
+
 # Important notes
 Everywhere in this chapter, we assume that:
 ```
