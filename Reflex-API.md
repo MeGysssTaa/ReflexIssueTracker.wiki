@@ -272,4 +272,18 @@ which transforms the given check name String to make it match the name in of its
 
 `String translateAndFormat(String key)` - Translates the specified key using the current theme, performs some sort of formatting (like colors and newlines) and adds Reflex's prefix (also from the current theme) to it, then returns the result. **@see translateThemeString(...).**
 
+`boolean isConnectedToCloud()` - Returns whether Reflex is connected to Reflex Cloud at the moment.
 
+`ReflexAPI connectToCloud(String key)` - Tells Reflex to establish a new Cloud connection and use the specified key for authorization. **WARNING:** you must check for and close any active connection(s) first. Otherwise, the behavior of your call will be **undefined**. **@see isConnectedToCloud().**
+
+`int getPingToCloud()` - Returns ping to Reflex Cloud at the moment (one direction). The number basically shows how long does it take in milliseconds for Cloud to deliver your server a 4-byte number. Measured as `(pingResponseTime - pingRequestTime) / 2`. If Cloud connections have never been established yet, then this method always returns zero. Otherwise, it returns the last ping packet latency **even if connection was lost**. **@see isConnectedToCloud().**
+
+`String reflexVersion()` - Returns Reflex plugin version (from its JAR's `plugin.yml`).
+
+`int nnVersion()` - Returns the neural network model file version Reflex is currently running with. **NOTE:** Reflex uses no NN models locally if Cloud is active. That is, this method's behavior is **undefined** if a Reflex Cloud connection is established. 
+
+`int apiVersion()` - Returns the version of Reflex API the currently installed Reflex plugin JAR cares. Same as accessing public static field `ReflexAPI.API_VERSION`.
+
+`int cloudProtocolVersion()` - Returns Reflex Cloud protocol version the currently installed Reflex plugin JAR cares.
+
+`String getReflexPrefix()` - Returns Reflex's prefix from the currently active theme.
