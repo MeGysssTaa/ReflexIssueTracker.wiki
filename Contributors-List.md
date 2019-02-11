@@ -4,15 +4,18 @@
 It wouldn't be possible for Reflex (nor for any other software) to develop and improve if there was just one guy working on it. Everything is as great as it is only and only thanks to other people contributing and helping. Here's a list of the most significant people in the life of Reflex, who contributed that much (or did something that cool) that they deserve to be listed somewhere.
 
 
+_Found yourself here and want to have a link bound to your name (e.g. to your Github account or sth like that)? Don't hesitate to contact us! [『 Discord (click) 』](https://g.reflex.rip/discord)_
+
+
 
 
 ## Reflex Development Team
 These bois create the most of things:
 
 
-* **DarksideCode** (German _(← that's a person's name, not a language!)_) — The one who gave Reflex a birth. Works mostly on the anticheat itself.
+* **[DarksideCode](https://github.com/MeGysssTaa)** (German _(← that's a person's name, not a language!)_) — The one who gave Reflex a birth. Works mostly on the anticheat itself.
 
-* **sinnlosername** (Florian) — First wanted to buy Reflex for his server with a 6 Kb scoreboard plugin instead of money. Now works on the most backend/server parts. He's also the author of the German _(← that's a language name now — Deutsch ;))_ translation.
+* **[sinnlosername](https://github.com/sinnlosername)** (Florian) — First wanted to buy Reflex for his server with a 6 Kb scoreboard plugin instead of money. Now works on the most backend/server parts. He's also the author of the German _(← that's a language name now — Deutsch ;))_ translation.
 
 * **Steven** (also Steven) — Used to provide us a really (really) cheap server for a while. Contributed pretty much into Reflex's Cloud Computings thing.
 
