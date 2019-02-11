@@ -16,7 +16,7 @@ These bois create the most of things:
 
 * **Steven** (also Steven) — Used to provide us a really (really) cheap server for a while. Contributed pretty much into Reflex's Cloud Computings thing.
 
-* **Manic97** (Michael) — Helps us with some expensive dark magic. He's cool, too, though may ~~sometimes~~ delay an update several weeks.
+* **Manic97** (Michael) — Helps us with some expensive dark magic. He's cool, too, though may ~~sometimes~~ delay updates several weeks.
 
 
 
