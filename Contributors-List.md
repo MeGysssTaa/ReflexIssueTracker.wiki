@@ -64,3 +64,12 @@ Thanks to these bois Reflex is available in a wide range of languages out of the
 * **Mhy278** — The Chinese (Traditional/Taiwan) theme **plus** the [Chinese (Simplified/China) overview translation](https://github.com/MeGysssTaa/ReflexIssueTracker/blob/master/Overview/Simplified%20Chinese%20(China).md) **plus** the [Chinese (Traditional/Taiwan) overview translation](https://github.com/MeGysssTaa/ReflexIssueTracker/blob/master/Overview/Traditional%20Chinese%20(Taiwan).md).
 
 * **[DianoxDragon](https://github.com/DianoxDragon)** — The [French overview translation](https://github.com/MeGysssTaa/ReflexIssueTracker/blob/master/Overview/French%20(France).md).
+
+
+
+
+## Others
+These are still cool. Respect them too:
+
+
+* **Johand** — support, some help, coolness, and more.
