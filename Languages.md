@@ -36,4 +36,4 @@ Don't forget to change **`LANG`** to the code of the language you wish to use (a
 
 
 # Help us translating Reflex!
-Most of the translations are created by **community members** (that is, by native speakers — we don't just use Google Translate!). Therefore, we really appreciate any help. Found an issue in one or more of the existing translations? Want to create an own translation to a language not present in the list above yet? **Don't hesitate to contact us, for example, [in Discord](https://g.reflex.rip/discord)!
+Most of the translations are created by **community members** (that is, by native speakers — we don't just use Google Translate!). Therefore, we really appreciate any help. Found an issue in one or more of the existing translations? Want to create an own translation to a language not present in the list above yet? **Don't hesitate to contact us, for example, [in Discord](https://g.reflex.rip/discord)!**
