@@ -1,6 +1,6 @@
 This page lists all the publicly available variations of Reflex's default, `ModernBlue`, theme.
 
-| [Click here if you are looking for details about Reflex's **themes system** instead.](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Themes)
+> [Click here if you are looking for details about Reflex's **themes system** instead.](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Themes)
 
 
 # Default Languages List
