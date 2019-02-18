@@ -4,5 +4,6 @@ Here you can find any changes ever made to the Reflex public API.
 
 ## v6
 Since: **Reflex 10.10-1U**
+
 Changes:
 * added field `ElytraMove` in enum `Cheat`.
