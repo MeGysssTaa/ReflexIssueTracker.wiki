@@ -13,15 +13,15 @@ killaura:
 # Available components
 The best way to see what you want to toggle is to look at Reflex's verbose messages. They all contain a `comp: NAME` part close to the end of them, where `NAME` is the name of the component that caused the flag. Here we'll also provide the full list of components Reflex has, with some short information regarding each of them. The `[LEGACY]` tag means that the component is outdated and will be removed in future.
 
-_This list is based on release **10.9-1U**. Other versions' lists may differ._
+_This list is based on release **10.10-1U**. Other versions' lists may differ._
 
 For more detailed info about what each component does and how it works, see [Reflex advanced configuration file](https://github.com/MeGysssTaa/ReflexIssueTracker/blob/master/advcfg.yml).
 
 ## Combat
 ### AntiKnockback
-**`vel.act`** — Checks horizontal velocity by knocking players back for a tiny random distance when they have any inventories open.
+(currently disabled, WIP) ~~**`vel.act`** — Checks horizontal velocity by knocking players back for a tiny random distance when they have any inventories open.~~
 
-**`vel.adr`** — Restricts midair movement direction changes.
+(currently disabled, WIP) ~~**`vel.adr`** — Restricts midair movement direction changes.~~
 
 **`vel.hrz`** — Checks horizontal velocity in combat.
 
@@ -77,9 +77,12 @@ For more detailed info about what each component does and how it works, see [Ref
 _NOTE: this check contains some more components. The others are listed in section "Player"._
 
 
-
 ### VehicleMove
 **`vehmv.boat`** — Monitors players' movement in vehicles, detects hacks such as BoatFly and BoatSpeed.
+
+
+### ElytraMove
+**`eltr.mv`** — Monitors player's movement with elytras, detects and blocks cheats like ElytraFly/Elytra+/ElytraSpeed.
 
 
 
@@ -99,6 +102,10 @@ _NOTE: this check contains some more components. The others are listed in sectio
 
 ### InvActions
 **`invact.civ`** — Detects some AutoArmor and ChestStealer cheats.
+
+**`invact.fiv`** — Monitors and limits inventory-clicking/chest-looting rates. Prevents cheaters from using too blatant ChestStealer/AutoLoot hacks.
+
+_NOTE: this check contains some more components. The others are listed in section "Movement"._
 
 
 ### ClientControl
