@@ -1,1 +1,1 @@
-todo
+## Obtaining a key / How to purchase
