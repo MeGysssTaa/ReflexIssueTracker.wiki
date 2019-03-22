@@ -72,4 +72,5 @@ Thanks to these bois Reflex is available in a wide range of languages out of the
 These are still cool. Respect them too:
 
 
+* **Wronger** — Countless help with testing and providing information about all different kinds of cheats, bypasses, false positives, exploits, and more.
 * **Johand** — support, some help, coolness, and more.
