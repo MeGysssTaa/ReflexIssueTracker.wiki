@@ -9,6 +9,7 @@ This page lists all the publicly available variations of Reflex's default, `Mode
 * Russian **(RU)**
 * German **(DE)**
 * Japanese **(JA)**
+* Dutch **(NL)**
 * Vietnamese **(VI)**
 * Portuguese (Brazil) **(pt-BR)**
 * Simplified Chinese (China) **(zh-CN)**
