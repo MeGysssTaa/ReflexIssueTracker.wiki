@@ -51,6 +51,8 @@ Thanks to these bois Reflex is available in a wide range of languages out of the
 
 * **NaNaShIMan** — The Japanese theme.
 
+* **ItsMennyo** — The Dutch theme.
+
 * **Viktor (Viktr)** — The Norwegian theme.
 
 * **Kukubaczek** — The Polish theme.
