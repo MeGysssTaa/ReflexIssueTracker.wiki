@@ -17,7 +17,7 @@ These bois create the most of things:
 
 * **[sinnlosername](https://github.com/sinnlosername)** (Florian) — First wanted to buy Reflex for his server with a 6 Kb scoreboard plugin instead of money. Now works on the most backend/server parts. He's also the author of the German _(← that's a language name now — Deutsch ;))_ translation.
 
-* **Steven** (also Steven) — Used to provide us a really (really) cheap server for a while. Contributed pretty much into Reflex's Cloud Computings thing.
+* **[StevenKGER](https://github.com/StevenKGER)** (Steven) — Used to provide us a really (really) cheap server for a while. Contributed pretty much into Reflex's Cloud Computings thing.
 
 * **Manic97** (Michael) — Helps us with some expensive dark magic. He's cool, too, though may ~~sometimes~~ delay updates several weeks.
 
