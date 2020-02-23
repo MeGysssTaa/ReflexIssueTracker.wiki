@@ -26,7 +26,7 @@ As already mentioned in paragraph **"Possible causes"**, some features of Reflex
 * cloud computings;
 * machine learning (NN-based checks);
 * some statistic-based aimbot checks (including `ka.yst`);
-* Some components of `BadPackets`;
+* some components of `BadPackets`;
 * themes system and translations.
 
 
