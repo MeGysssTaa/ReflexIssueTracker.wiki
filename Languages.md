@@ -33,7 +33,7 @@ general:
   ...
 ```
 
-Don't forget to change **`LANG`** to the code of the language you wish to use (all languages' codes are written near the respective language names in the list above, for example, "Russian **(RU)** → language code is `RU` here)!]
+Don't forget to change **`LANG`** to the code of the language you wish to use (all languages' codes are written near the respective language names in the list above, for example, "Russian **(RU)** → language code is `RU` here)!
 
 
 # Help us translating Reflex!
