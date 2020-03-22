@@ -1,7 +1,7 @@
 > **Reflex Moonlight is a _planned_ extended version of Reflex with more cool and handy features. [Join our Discord for details!](https://g.reflex.rip/discord)**
 
 
-## Planned features
+## Features
 * Ability to hide the `/reflex` command from regular players.
 * Access to **development builds**, or, in other words, early access to new features, such as new checks, newer Minecraft versions support, experimental features, and more.
 * A special `BadPackets` component that can detect **cheats' files on players' computers from server-side**, without having your players to install anything (using an old exploit; only works for **1.8 clients**).
