@@ -11,7 +11,7 @@
 
 ## Obtaining a key / How to purchase
 
-> Price: **8€** (lifetime).
+> Price: **7.5€** (lifetime).
 
 Reflex Moonlight is currently under development, but it's **nearly ready!** We will notify you when it's ready for purchase. **[Join our Discord to stay up to date!](https://g.reflex.rip/discord)**
 
