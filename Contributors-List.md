@@ -75,4 +75,5 @@ These are still cool. Respect them too:
 
 
 * **Wronger** — Countless help with testing and providing information about all different kinds of cheats, bypasses, false positives, exploits, and more.
-* **Johand** — support, some help, coolness, and more.
+* **Johand** — support, some help, and more.
+* **Viktr** — support, some buyers attraction, testserver improvements, and more.
