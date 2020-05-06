@@ -28,9 +28,9 @@ These bois create the most of things:
 These bois are doing/have done some/many other kinds of substantial contributions:
 
 
-* **The LastCraft Network (play.lastcraft.net)** (CTAC0H, IBROI, Enot, VariationTime, Kambet) — Much (really) of testing. I guess we have more bugs reported by them than there are stars in the entire Universe (false positives, bypasses, bugs, console errors, compatibility and performance issues, and more!). They also provide us with tons of data for our insatiable neural networks. And also they are one of the ones who started spreading Reflex, sharing it with friends, etc., thus making it more than a fifty-buyers plugin.
+* **The LastCraft Network (play.lastcraft.net)** (CTAC0H, IBROI, Enot, VariationTime) — Much (really) of testing. I guess we have more bugs reported by them than there are stars in the entire Universe (false positives, bypasses, bugs, console errors, compatibility and performance issues, and more!). They also provide us with tons of data for our insatiable neural networks. And also they are one of the ones who started spreading Reflex, sharing it with friends, etc., thus making it more than a fifty-buyers plugin.
 
-* **The LiteCloud Network (mc.litecloud.me)** (Vlundik) — Also much testing and support (including moral). They have speeded the development of 10.0 up significantly one day.
+* **The LiteCloud Network (mc.litecloud.me)** (Vlundik, Kambet) — Also much testing and support (including moral). They have speeded the development of 10.0 up significantly one day.
 
 * **The Dard of Craft Server (playdard.ru)** (brinza) — Contributed a lot in the development of 10.0.
 
