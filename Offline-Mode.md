@@ -42,5 +42,5 @@ Due to this all, it is impossible to properly provide support for servers runnin
 Before contacting us, please try to resolve the issue yourself drawing on the following instructions:
 
 1. Try to wait 10-30 minutes after the offline mode issue happened for the first time. Then restart your server.
-2. If the issue persists, check your **firewall, ip-tables and hosts**. Make sure you **allow** both **incoming** and **outgoing** packets **from/to** our servers: **`reflex.rip`** and **`julia.reflex.rip`**. If you need the IPs themselves, just `ping` these hostnames: `ping reflex.rip` and `ping elisabeth.reflex.rip`. Then wait some time and retry.
+2. If the issue persists, check your **firewall, ip-tables and hosts**. Make sure you **allow** both **incoming** and **outgoing** packets **from/to** our servers: **`reflex.rip`** and **`julia.reflex.rip`**. If you need the IPs themselves, just `ping` these hostnames: `ping reflex.rip` and `ping julia.reflex.rip`. Then wait some time and retry.
 3. If the issue still persists, **please contact us, preferably [in Discord](https://g.reflex.rip/discord)**.
