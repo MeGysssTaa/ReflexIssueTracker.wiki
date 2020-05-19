@@ -1,4 +1,4 @@
-> **Reflex Moonlight is a _planned_ extended version of Reflex with more cool and handy features. [Join our Discord for details!](https://g.reflex.rip/discord)**
+> **Reflex Moonlight is an extended version of Reflex with more cool and handy features. [Join our Discord for details!](https://g.reflex.rip/discord)**
 
 
 ## Features
@@ -11,7 +11,13 @@
 
 ## Obtaining a key / How to purchase
 
-> Price: **7.5€** (lifetime).
+### Price: **7.5€** (lifetime)
 
-Reflex Moonlight is currently under development, but it's **nearly ready!** We will notify you when it's ready for purchase. **[Join our Discord to stay up to date!](https://g.reflex.rip/discord)**
+1. Contact **`DarksideSkid#1491`** in Discord (or **[in VK](https://vk.com/darksidecode)**) and tell me that you're interested in purchasing **Reflex Moonlight**.
+> Please note that if you **have not purchased [Reflex](https://g.reflex.rip/spigot)** yet then Reflex's price (10€) will be added to the *Moonlight** price, for a total of **17.5€**.
 
+2. After getting your **Moonlight key**, [follow these instructions](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-Boot).
+
+3. Got everything working? Make sure to check **the rest of our Wiki** and have fun being a little bit cooler than others! 
+
+> If you're having trouble installing or configuring anything, **[you can always reach us in Discord](https://g.reflex.rip/discord)**!
