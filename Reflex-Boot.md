@@ -5,7 +5,7 @@
 
 ## Downloads
 
-> *Please note that it's only needed if you're a **[Moonlight member](https://g.reflex.rip/moonlight)**.* If you are not a member yet for some reason, either **[become one](https://g.reflex.rip/moonlight)** or download Reflex from [SpigotMC](https://g.reflex.rip/spigot) just like an ordinary plugin.
+> *Please note that it's only needed if you're a **[Moonlight member](https://g.reflex.rip/moonlight)**. If you are not a member yet for some reason, either **[become one](https://g.reflex.rip/moonlight)** or download Reflex from [SpigotMC](https://g.reflex.rip/spigot) just like an ordinary plugin.*
 
 ### [↓ DOWNLOAD](https://g.reflex.rip/boot)
 
