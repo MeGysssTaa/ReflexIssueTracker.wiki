@@ -14,7 +14,7 @@
 ### Price: **7.5€** (lifetime)
 
 1. Contact **`DarksideSkid#1491`** in Discord (or **[in VK](https://vk.com/darksidecode)**) and tell me that you're interested in purchasing **Reflex Moonlight**.
-> Please note that if you **have not purchased [Reflex](https://g.reflex.rip/spigot)** yet then Reflex's price (10€) will be added to the *Moonlight** price, for a total of **17.5€**.
+> Please note that if you **have not purchased [Reflex](https://g.reflex.rip/spigot)** yet then Reflex's price (10€) will be added to the **Moonlight** price, for a total of **17.5€**.
 
 2. After getting your **Moonlight key**, [follow these instructions](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-Boot).
 
