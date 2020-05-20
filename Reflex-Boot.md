@@ -37,7 +37,7 @@ Run command **`rboot <'eu'/'usa_china'> <id> <key>`** in your server **console**
 
 Give Reflex Boot **up to a few minutes** to install and setup everything for you. If everything went right, a message starting with *"Successfully downloaded and installed Reflex"* will be displayed. **You can now restart your server and enjoy the latest version of Reflex!**
 
-> **NOTE #1:** you don't need to copy your Moonlight key in Reflex's configuration manually — Reflex Boot has already done that for you.
+> **NOTE #1:** you don't need to copy your Moonlight key in Reflex's configuration manually — Reflex Boot has already done that for you!
 
 > **NOTE #2:** Reflex Boot creates Reflex's default `Reflex/config.yml` automatically on your **first installation**. This means that you can start playing around with Reflex's configuration **right after Reflex Boot installs Reflex**, without having to restart your server multiple times!
 
