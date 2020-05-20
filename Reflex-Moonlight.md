@@ -24,3 +24,11 @@
 3. Got everything working? Make sure to check **the rest of our Wiki** and have fun being a little bit cooler than others! 
 
 > If you're having trouble installing or configuring anything, **[you can always reach us in Discord](https://g.reflex.rip/discord)**!
+
+## Planned features
+
+> If you have any suggestions don't hesitate **[to write us in Discord](https://g.reflex.rip/discord)!**
+
+These are the features we are thinking of shipping with **Moonlight** one day:
+* comprehensive Reflex usage statistics for your server (the number of players detected/kicked/banned by each check/component etc), possibly including **charts**;
+* various cool **ban animations**.
