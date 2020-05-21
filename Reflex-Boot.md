@@ -13,7 +13,7 @@ If you have already installed Reflex before, delete its `.jar` file (the plugin 
 
 ### Step 2
 
-If you're running an **1.14+ server __OR__ PaperSpigot**, please [install "PaperLibs"](https://g.reflex.rip/libs).
+If you're running an **1.14+ server __OR__ PaperSpigot**, please **[install "PaperLibs"](https://g.reflex.rip/libs)**.
 
 ### Step 3
 
