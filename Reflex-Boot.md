@@ -7,15 +7,19 @@
 
 ## Usage
 
-### Step 0
+### Step 1
 
 If you have already installed Reflex before, delete its `.jar` file (the plugin itself) from your `plugins/` folder.
 
-### Step 1
+### Step 2
+
+If you're running an **1.14+ server __OR__ PaperSpigot**, please [install "PaperLibs"](https://g.reflex.rip/libs).
+
+### Step 3
 
 **[Download Reflex Boot](https://g.reflex.rip/boot)** and install it in your `plugins/` folder. **Restart your server**.
 
-### Step 2
+### Step 4
 
 You will see a big "welcome" message starting with *"If this is the first time you are installing Reflex Boot*". Now you need to find out your **SpigotMC user ID**. You can do so by logging into your SpigotMC account — https://spigotmc.com/
 
@@ -25,7 +29,7 @@ And then opening **your profile page**. Your **ID** can be found in the browser 
 
 ![](https://blob.sx/9uvS)
 
-### Step 3
+### Step 5
 
 Run command **`rboot <'eu'/'usa_china'> <id> <key>`** in your server **console**:
 
@@ -33,7 +37,7 @@ Run command **`rboot <'eu'/'usa_china'> <id> <key>`** in your server **console**
 * the second parameter (`<id>`) is your **SpigotMC user ID**. Insert the number you got in **[step 2](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-Boot#step-2)**;
 * the third parameter (`<key>`) is your personal **Moonlight key** — the one you got right after purchasing **Moonlight**.
 
-### Step 4
+### Step 6
 
 Give Reflex Boot **up to a few minutes** to install and setup everything for you. If everything went right, a message starting with *"Successfully downloaded and installed Reflex"* will be displayed. **You can now restart your server and enjoy the latest version of Reflex!**
 
