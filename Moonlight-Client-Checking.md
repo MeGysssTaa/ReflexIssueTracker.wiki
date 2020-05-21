@@ -14,7 +14,7 @@ It's **extremely important** to note that this check **cannot** know if a certai
 
 > This means that if a player has installed a hacked client **a long time ago**, even if now they join your server with **vanilla**, they **will still be detected, lagged and/or kicked**.
 
-For this reason **it is strongly recommended** to **notify your players** about the presence of this sort of a check on your server and **tell them to delete any cheating-related files from their computers before playing on your server**. 
+For this reason **it is strongly recommended** to **notify your players** about the presence of this sort of a check on your server and **tell them to delete any cheating-related files from their computers before playing on your server** (cleaning up the `.minecraft` folder is *usually* enough).
 
 > Moreover, since this is an exploit, running this check on your players without a prior notice might be **illegal** in some countries. So, once again, it is strongly recommended to let your players know their files might be checked.
 
