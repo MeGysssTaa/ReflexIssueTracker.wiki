@@ -1,6 +1,10 @@
 > **[What is Reflex Boot?](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-Boot)**
 
 
+## 2.1.1
+* Fix a console error related to scheduled updates checker on 1.15+ servers.
+
+
 ## 2.1.0
 * Reflex Boot will now **automatically** download, install, and load **ProtocolLib** for you in case it's missing prior to Reflex installation. More automation!
 * Added **scheduled Reflex updates checker**. Reflex Boot will now look for Reflex updates and install them for you even while the server is running *(in the previous versions, a double-restart was required for an update to be detected and applied)*.
