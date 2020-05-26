@@ -1,4 +1,4 @@
-> **[What is Reflex Boot?](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-Boot)**
+> ##[What is Reflex Boot?](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-Boot)
 
 
 ## 2.2.0
