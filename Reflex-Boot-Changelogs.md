@@ -1,7 +1,7 @@
 > **[What is Reflex Boot?](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-Boot)**
 
 
-# 2.2.0
+## 2.2.0
 * Reflex Boot will now update **itself automatically**, too!
 
 ## 2.1.1
