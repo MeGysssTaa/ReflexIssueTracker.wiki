@@ -2,7 +2,7 @@
 
 
 ## 2.2.0
-* Reflex Boot will now update **itself automatically**, too!
+* Reflex Boot will now update **itself automatically**, too! Make sure your JAR is **always** named `reflex-boot.jar`, though, otherwise it won't work!
 
 ## 2.1.1
 * Fix a console error related to scheduled updates checker on 1.15+ servers.
