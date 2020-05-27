@@ -19,6 +19,8 @@ If you're running an **1.14+ server __OR__ PaperSpigot**, please **[install "Pap
 
 **[Download Reflex Boot](https://g.reflex.rip/boot)** and install it in your `plugins/` folder. **Restart your server**.
 
+> **IMPORTANT:** please **do not rename** Reflex Boot JAR, otherwise it will not be able to update itself properly. Make sure it is always named `reflex-boot.jar`
+
 ### Step 4
 
 You will see a big "welcome" message starting with *"If this is the first time you are installing Reflex Boot*". Now you need to find out your **SpigotMC user ID**. You can do so by logging into your SpigotMC account — https://spigotmc.com/
@@ -48,4 +50,4 @@ Give Reflex Boot **up to a few minutes** to install and setup everything for you
 
 ## What's next
 
-After your first **Reflex Boot** installation, all that left is to **[make sure you have joined our Discord server](https://g.reflex.rip/discord)** and keep an eye on your server logs (or just make sure you restart your server occasionally). **Reflex Boot** will now **check for Reflex updates and install them automatically** whenever your server is starting — and all you'll need for those updates to take effect is simply to **restart your server!**
+After your first **Reflex Boot** installation, all that left is to **[make sure you have joined our Discord server](https://g.reflex.rip/discord)** and keep an eye on your server logs (or just make sure you restart your server occasionally). **Reflex Boot** will now **check for Reflex updates and install them automatically** whenever your server is starting — and all you'll need for those updates to take effect is simply to **restart your server!** *(Did I already say that Reflex Boot updates itself automatically, too?)*
