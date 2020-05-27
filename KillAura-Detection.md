@@ -24,4 +24,12 @@ This all gets even more complicated when it comes to *false positives* — those
 Although other anticheat solutions claim to detect KillAura as well, here in **[Reflex](https://g.reflex.rip/spigot)** we focus on it more than anybody else. Our comprehensive combat analyses not only include classical *(and improved!)* KillAura detection mechanisms, but also take advantage of *mathematical statistics* and *machine learning (neural networks)*. This all, combined with our *[unique lag accounting system](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Lag-Accounting)* and *continuous detection experiments and thorough testing,* is exactly what leaves **[Reflex's](https://g.reflex.rip/spigot)** KillAura detection *unmatched*.
 
 
+## Is [Reflex](https://g.reflex.rip/spigot) flawless?
+**Nothing in this world is flawless :(** 
+
+However, we still do our best to protect your server better than our competitors. And that includes our *highest-grade support*. If you ever happen to experience any kind of issue with **[Reflex](https://g.reflex.rip/spigot)**, make sure to **[contact us](https://g.reflex.rip/discord)**, and we *guarantee* you that we will *always find a way to solve your problems*, be that just a few simple *configuration tweaks*, *personal [advanced configuration assistance](https://g.reflex.rip/advcfg)* or *fixes in plugin's code*.
+
+Although we must admit that even our KillAura detection *is bypassable*, we *guarantee* you that any combat cheat that gives hacker *any unfair advantage over legitimate players* will be punished, and those who manage to stay undetected will make *a lot of effort to*, ultimately rendering the whole purpose of cheating on your **[Reflex-protected server](https://g.reflex.rip/spigot)** *useless*, thus keeping up your great *competitive environment*.
+
+
 > *If any of your questions were not answered in this article, **[don't hesitate to ask us in Discord](https://g.reflex.rip/discord)**!*.
