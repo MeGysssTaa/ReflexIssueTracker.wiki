@@ -17,7 +17,7 @@ Sadly, that's not the end. There are also *"advanced"* KillAuras, that are *immu
 
 This all gets even more complicated when it comes to *false positives* — those moments when a fair player gets classified by the server as a *cheater* and gets *falsely kicked or banned*. Since many modern cheats *resemble legit players' behavior* a lot, it is very difficult to detect them properly, without interrupting the gameplay of fair PvPers.
 
-# The solution
+## The solution
 **[Reflex](https://g.reflex.rip/spigot) is able to deal with all types of KillAura/Reach/Aimbot.** It comes with a plenty of *packet analyses* that inspect the behavior of players and detect any *significant* deviations from *the norms*, including *slight Reach/Hitbox adjustments*, *ability to attack through entities*, *ability to switch between targets too quickly*, *non-human-like head and body movement, aiming and clicking*, and more. Moreover, **[Reflex](https://g.reflex.rip/spigot)** is able not only to *detect suspicious combat patterns*, but also to *enforce cheaters to behave legitimately* by *canceling illegal actions* and *applying specific penalties*.
 
 
