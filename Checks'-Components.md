@@ -2,12 +2,12 @@
 In order to make everything smooth and not too cumbersome we've combined many "small" checks into a few "big" ones. For example, Reflex's single `KillAura` check includes a variety of "sub-checks" that share some data and the number of violations per player (for instance, the bots flying around — "forcefield", high reach/angle offsets detection — "hitbox", etc.). We call these "sub-checks" **components**.
 
 # Capabilities
-The components system allows us to implement very handy stuff like disabling certain "sub-checks" while keeping other parts of a check working. For example, if you wish to disable the `ka.ffd` component of the `KillAura` check, you add this component's name into `killaura.disabled_checks` list in the config, like so:
+The components system allows us to implement very handy stuff like disabling certain "sub-checks" while keeping other parts of a check working. For example, if you wish to disable the `ka.drn` component of the `KillAura` check, you add this component's name into `killaura.disabled_checks` list in the config, like so:
 ```yaml
 killaura:
     ...
     disabled_checks:
-    - "ka.ffd"
+    - "ka.drn"
 ```
 
 > Although just disabling a component that *you* think is broken is simpler than [contacting us](https://g.reflex.rip/discord), we still **encourage** you to **report any bugs you have so that we *fix* them**, rather than silently toggle parts of the anticheat off.
