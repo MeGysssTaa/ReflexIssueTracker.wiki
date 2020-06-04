@@ -1,7 +1,7 @@
 > ## [What is Reflex Boot?](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-Boot)
 
 
-# 2.3.0
+## 2.3.0
 * Added command **`rupdate`**, that reloads Reflex Boot configuration and forces an immediate check for updates on the selected branch. That is, **you no longer have to restart your server to switch updates branches**!
 * The `shutdown_on_update` feature will now only shut your server down if it has just started. Your server will no longer be stopped by Reflex Boot on scheduled updates.
 * Reflex Boot will now automatically download the latest version of ProtocolLib from its CI **if it is not installed at all**.
