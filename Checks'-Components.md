@@ -10,7 +10,7 @@ killaura:
     - "ka.ffd"
 ```
 
-> Although just disabling a component that *you* think is broken is simpler than [contacting us](https://g.reflex.rip/discord), we still **encourage** you to **report any bugs you have so that we *fix* them**, rather than silently toggling parts of the anticheat off.
+> Although just disabling a component that *you* think is broken is simpler than [contacting us](https://g.reflex.rip/discord), we still **encourage** you to **report any bugs you have so that we *fix* them**, rather than silently toggle parts of the anticheat off.
 
 
 # Available components
