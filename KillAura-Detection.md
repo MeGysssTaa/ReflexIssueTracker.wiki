@@ -24,6 +24,12 @@ This all gets even more complicated when it comes to *false positives* — those
 Although other anticheat solutions claim to detect KillAura as well, here in **[Reflex](https://g.reflex.rip/spigot)** we focus on it more than anybody else. Our comprehensive combat analyses not only include classical *(and improved!)* KillAura detection mechanisms, but also take advantage of *mathematical statistics* and *machine learning (neural networks)*. This all, combined with our *[unique lag accounting system](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Lag-Accounting)* and *continuous detection experiments and thorough testing,* is exactly what leaves **[Reflex's](https://g.reflex.rip/spigot)** KillAura detection *unmatched*.
 
 
+## Detection methods
+In **[Reflex](https://g.reflex.rip/spigot)**, we utilize a broad range of ways to prevent cheaters from breaking into your competitive environment and removing them if they manage to do so: from plain-old *NPC checks* tuned to the perfection and accurate *ray-tracing/hitbox calculation* to deep *behavior analysis* and experimental *statistics-based* surveillance.
+
+Despite some of the rumors, **all** of the methods we use are effective in one or another way, and they all do their job well. If you'd like to deep dive into our detection methods, **[see the Check's Components page](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Checks'-Components).**
+
+
 ## Is [Reflex](https://g.reflex.rip/spigot) flawless?
 **Nothing in this world is flawless :(** 
 
