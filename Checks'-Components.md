@@ -16,7 +16,7 @@ killaura:
 # Available components
 The best way to see what you want to toggle is to look at Reflex's verbose messages. They all contain a `comp: NAME` part close to the end of them, where `NAME` is the name of the component that caused the flag. Here we'll also provide the full list of components Reflex has, with some short information regarding each of them. The `[LEGACY]` tag means that the component is outdated and will be removed in the future.
 
-_This list is based on release **10.11-1-15c5412**. Other versions' lists may differ._
+_This list is based on release **10.13-1-fe75a15**. Other versions' lists may differ._
 
 For more detailed info about what each component does and how it works, see [Reflex advanced configuration file](https://github.com/MeGysssTaa/ReflexIssueTracker/blob/master/advcfg.yml).
 
