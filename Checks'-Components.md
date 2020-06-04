@@ -10,6 +10,9 @@ killaura:
     - "ka.ffd"
 ```
 
+> Although just disabling a component that *you* think is broken is simpler than [contacting us](https://g.reflex.rip/discord), we still **encourage** you to **report any bugs you have so that we *fix* them**, rather than silently toggling parts of the anticheat off.
+
+
 # Available components
 The best way to see what you want to toggle is to look at Reflex's verbose messages. They all contain a `comp: NAME` part close to the end of them, where `NAME` is the name of the component that caused the flag. Here we'll also provide the full list of components Reflex has, with some short information regarding each of them. The `[LEGACY]` tag means that the component is outdated and will be removed in the future.
 
