@@ -2,7 +2,7 @@
 In order to make everything smooth and not too cumbersome we've combined many "small" checks into a few "big" ones. For example, Reflex's single `KillAura` check includes a variety of "sub-checks" that share some data and the number of violations per player (for instance, the bots flying around — "forcefield", high reach/angle offsets detection — "hitbox", etc.). We call these "sub-checks" **components**.
 
 # Capabilities
-The components system allows us to implement very handy stuff like disabling certain "sub-checks" while keeping other parts of a check working. For example, if you wish to disable the `ka.ffd` component of the `KillAura` check, you add this component's name into `killaura.disabled_checks` list in config, like so:
+The components system allows us to implement very handy stuff like disabling certain "sub-checks" while keeping other parts of a check working. For example, if you wish to disable the `ka.ffd` component of the `KillAura` check, you add this component's name into `killaura.disabled_checks` list in the config, like so:
 ```yaml
 killaura:
     ...
@@ -11,7 +11,7 @@ killaura:
 ```
 
 # Available components
-The best way to see what you want to toggle is to look at Reflex's verbose messages. They all contain a `comp: NAME` part close to the end of them, where `NAME` is the name of the component that caused the flag. Here we'll also provide the full list of components Reflex has, with some short information regarding each of them. The `[LEGACY]` tag means that the component is outdated and will be removed in future.
+The best way to see what you want to toggle is to look at Reflex's verbose messages. They all contain a `comp: NAME` part close to the end of them, where `NAME` is the name of the component that caused the flag. Here we'll also provide the full list of components Reflex has, with some short information regarding each of them. The `[LEGACY]` tag means that the component is outdated and will be removed in the future.
 
 _This list is based on release **10.11-1-15c5412**. Other versions' lists may differ._
 
@@ -39,23 +39,25 @@ For more detailed info about what each component does and how it works, see [Ref
 
 **`ka.clk`** — Checks for unnatural clicks, detects some "clicking-related" cheats/mouse-extensions/mods.
 
-**`ka.drn`** — **[LEGACY — REPLACED WITH `ka.hbx`]** Forces players to look at their target properly when attacking.
+(disabled by default) ~~**`ka.drn`** — **[LEGACY — REPLACED WITH `ka.hbx`]** Forces players to look at their target properly when attacking.~~
 
 **`ka.fts`** — Detects multiaura (forbids to attack more than one entity at a time).
 
-**`ka.ffd`** — Places many invisible and one visible ("live") "bots" (fake players) near player during combat. Weeds out many old and/or bad hacked clients without a proper AntiBot.
+**`ka.ffd`** — Places many invisible and one visible ("live") "bots" (fake players) near players during combat. Weeds out many old and/or bad hacked clients without a proper AntiBot.
 
-**`ka.fe`** — Assists `ka.ffd` and hardens creation of a proper AntiBot by spawning invisible bots like `ka.ffd`, but which should be hit by legit players.
+**`ka.fe`** — Assists `ka.ffd` and hardens the creation of a proper AntiBot by spawning invisible bots like `ka.ffd`, but which should be hit by legit players.
 
 **`ka.heu`** — Collects combat behavior data of a player for a quite long period of time, then passes it to a pre-trained neural network that tells whether the player is cheating or not, and how likely. Detects most killaura and aimbot cheats.
 
-**`ka.hbx`** — Ensures that player's victim is reachable and can be attacked. Combines "reach" and "angle/direction" checks in one.
+**`ka.hbx`** — Ensures that the player's victim is reachable and can be attacked. Combines "reach" and "angle/direction" checks in one.
 
-**`ka.imp`** — Detects normally impossible hits (e.g. when blocking, eating or sleeping).
+**`ka.imp`** — Detects normally impossible hits (e.g. when blocking, eating, or sleeping).
 
 **`ka.pts`** — Checks player's movement direction during combat.
 
-**`ka.rh`** — **[LEGACY — REPLACED WITH `ka.hbx`]** Ensures that player's target is within the legit attack range.
+**`ka.ra`** — Combines several techniques to detect KillAuras that give cheaters significant advantage.
+
+**`ka.rh`** — **[LEGACY — REPLACED WITH `ka.hbx`]** Ensures that the player's target is within the legit attack range.
 
 **`ka.pod`** — Checks raw packet order and delay during combat.
 
@@ -65,7 +67,7 @@ For more detailed info about what each component does and how it works, see [Ref
 
 
 ### Criticals
-**`crit.mtn`** — Checks for illegal Y motion during attacks.
+**`crit.mtn`** — Checks for illegal Y motion during attacks (plain-old Packet Criticals).
 
 
 
