@@ -19,6 +19,11 @@ For this reason **it is strongly recommended** to **notify your players** about 
 > Moreover, since this is an exploit, running this check on your players without a prior notice might be **illegal** in some countries. So, once again, it is strongly recommended to let your players know their files might be checked.
 
 
+## Lunar Client
+
+At the moment, we let this check detect **AlphaAntiLeak installation**. Although AAL is generally just a Java application protection service ("anti-leak"), sadly, *most (nearly all)* of the applications protected by it are **Minecraft hacked clients**. One of the most popular non-cheating applications distributed through AAL is **Lunar Client**, and, at the moment, you have to tell your players to delete it (or move it in a different folder) to play on your server if you want to enable the client checking feature. We believe detecting tens of AAL-hosted hacked clients worths blocking a single *"legit-modded"* one.
+
+
 ## Enabling
 
 In order to enable client checking, just navigate this option in Reflex's `config.yml` and set it to `true`:
