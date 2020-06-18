@@ -1,6 +1,6 @@
-_❕ This documentation is written for Reflex public API version **5**_
+> This documentation is written for Reflex public API version __**7**__
 
-_❕ [『 Click to view API changelogs 』](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-API-Changelogs)_
+> *[Click to head to the API changelogs page...](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-API-Changelogs)*
 
 
 # Introduction
@@ -12,16 +12,43 @@ There are often situations when one may want to somehow interact with an applica
 
 
 
-# Download
-You can always download the latest version of **Reflex API** JAR from https://g.reflex.rip/api
+# Installation
 
+## Maven
 
+```xml
+<repositories>
+    <repository>
+        <id>reflex.public</id>
+        <name>Public Reflex Repository</name>
+        <url>https://archiva.reflex.rip/repository/public/</url>
+    </repository>
+</repositories>
 
+<dependencies>
+    <dependency>
+        <groupId>rip.reflex</groupId>
+        <artifactId>ReflexAPI</artifactId>
+        <version>7</version>
+    </dependency>
+</dependencies>
+```
 
-# Maven
-We haven't got a public Maven repository at the moment. *Maybe* we'll get one in the future.
+## Gradle
 
-For now, please download [the ordinary API JAR](https://g.reflex.rip/api) and install it manually into your local Maven repository as per instructions here: https://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html
+```groovy
+repositories {
+    maven {
+        name 'Public Reflex Repository'
+        url 'https://archiva.reflex.rip/repository/public/'
+    }
+}
+
+dependencies {
+    implementation group: 'rip.reflex', name: 'ReflexAPI', version: '7'
+}
+```
+
 
 
 
