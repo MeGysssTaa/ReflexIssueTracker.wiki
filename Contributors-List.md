@@ -79,6 +79,8 @@ Thanks to these bois Reflex is available in a wide range of languages out of the
 
 * **hknn** — Turkish translation for https://my.reflex.rip/
 
+* **6pak** — Polish translation for https://my.reflex.rip/
+
 
 
 
