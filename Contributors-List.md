@@ -1,4 +1,4 @@
-> «Alone we can do so little, together we can do so much.» — Helen Keller
+> *«Alone we can do so little, together we can do so much.» — Helen Keller*
 
 
 It wouldn't be possible for Reflex (nor for any other software) to develop and improve if there was just one guy working on it. Everything is as great as it is only and only thanks to other people contributing and helping. Here's a list of the most significant people in the life of Reflex, who contributed that much (or did something that cool) that they deserve to be listed somewhere.
@@ -76,6 +76,8 @@ Thanks to these bois Reflex is available in a wide range of languages out of the
 * **Loyisa** — Simplified Chinese translation for https://my.reflex.rip/
 
 * **Baked Not Fried (xPain69)** — Italian translation for https://my.reflex.rip/
+
+* **hknn** — Turkish translation for https://my.reflex.rip/
 
 
 
