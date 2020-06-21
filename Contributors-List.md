@@ -69,6 +69,14 @@ Thanks to these bois Reflex is available in a wide range of languages out of the
 
 * **[DianoxDragon](https://github.com/DianoxDragon)** — The [French overview translation](https://github.com/MeGysssTaa/ReflexIssueTracker/blob/master/Overview/French%20(France).md).
 
+* **Jokni** — Finnish translation for https://my.reflex.rip/
+
+* **felibouille** — French translation for https://my.reflex.rip/
+
+* **Loyisa** — Simplified Chinese translation for https://my.reflex.rip/
+
+* **Baked Not Fried (xPain69)** — Italian translation for https://my.reflex.rip/
+
 
 
 
