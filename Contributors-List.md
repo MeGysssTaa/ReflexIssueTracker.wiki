@@ -81,6 +81,8 @@ Thanks to these bois Reflex is available in a wide range of languages out of the
 
 * **6pak** — Polish translation for https://my.reflex.rip/
 
+* **Johand** — Norwegian translation for https://my.reflex.rip/
+
 
 
 
