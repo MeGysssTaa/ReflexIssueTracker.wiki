@@ -30,6 +30,7 @@ There are often situations when one may want to somehow interact with an applica
         <groupId>rip.reflex</groupId>
         <artifactId>ReflexAPI</artifactId>
         <version>7</version>
+        <scope>provided</scope>
     </dependency>
 </dependencies>
 ```
