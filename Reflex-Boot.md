@@ -5,6 +5,10 @@
 > If you are not a **[Moonlight member](https://g.reflex.rip/moonlight)** yet, then you don't need to install **Reflex Boot**. Either **[become one](https://g.reflex.rip/moonlight)** or ignore this page^^
 
 
+## Change Logs
+### [See this page](https://g.reflex.rip/boot-changelogs)
+
+
 ## Usage
 
 ### Step 1
