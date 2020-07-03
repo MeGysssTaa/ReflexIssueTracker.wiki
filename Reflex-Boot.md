@@ -6,7 +6,7 @@
 
 
 ## Change Logs
-### [See this page](https://g.reflex.rip/boot-changelogs)
+> ### [See this page](https://g.reflex.rip/boot-changelogs)
 
 
 ## Usage
