@@ -3,7 +3,7 @@ Current documentated version: `1.0.0`. The version live may be newer.
 
 API Base URL: `https://my.reflex.rip/api/v1`
 
-NOTE: All request bodys have to be provied as JSON formatted string.
+NOTE: All request bodies have to be provided as JSON formatted string.
 
 IMPORTANT: Not all errors are listed with their example response. Some errorCodes may occur that you have never seen before. Watch out and don't be scared.
 
@@ -462,6 +462,32 @@ Example response::
     "pageSize": 2,
     "totalEntries": 3,
     "totalPages": 4
+}
+----
+Errors::::
+401: Invalid session +
+403: Session with cookie used without cookie send / session with API key used in cookie when cookie hasn't been requested
+[source,json]
+----
+{
+    "status": "error",
+    "errorCode": "SESSION_INVALID"
+}
+----
+
+=== DELETE `/whitelist/ips`
+Description::
+Delete all IP addresses from whitelist
+Request params:: none
+Query params:: none
+Request body:: none
+Example response::
+200:
+[source,json]
+----
+{
+    "status": "success",
+    "information": "DELETED"
 }
 ----
 Errors::::
