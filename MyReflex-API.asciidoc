@@ -12,6 +12,7 @@ IMPORTANT: Not all errors are listed with their example response. Some errorCode
 === GET `/`
 Description::
 You want to know who you are talking to, right?
+Request params:: none
 Query params:: none
 Request body:: none
 Example response:: 
@@ -28,6 +29,7 @@ Example response::
 === GET `/auth`
 Description::
 Get a list of all sessions
+Request params:: none
 Query params:: optional
 * page (not <0, required if page_size specified) [int]
 * page_size (not <0, required if page specified) [int]
@@ -75,6 +77,7 @@ Errors::::
 === POST `/auth`
 Description::
 Authenticate to the service
+Request params:: none
 Query params:: none
 Request body::
 * username (from SpigotMC.org, required if userID not set) [string]
