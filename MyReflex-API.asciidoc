@@ -16,6 +16,7 @@ Request params:: none
 Query params:: none
 Request body:: none
 Example response:: 
+200:
 [source,json]
 ----
 {
@@ -168,7 +169,7 @@ Errors::
 Description::
 Invalidate a specific session
 Request params::
-* id (me -> current session _or_ specific session id, e.g. 1337)
+* id (me -> current session _or_ specific session id, e.g. 1337) [string _or_ int]
 Query params:: none
 Request body:: none
 Example response::
