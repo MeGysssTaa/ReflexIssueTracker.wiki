@@ -1,5 +1,7 @@
-The MyReflex API is an interface to manage your whitelist and security settings. +
-Current documentated version: `1.0.0`. The version live may be newer.
+## MyReflex is our web panel that allows you to manage your Reflex copy access — https://my.reflex.rip/
+
+The MyReflex API is an interface to manage your whitelist and security settings programmatically. +
+Current documented version: `1.0.0`. The version live may be newer.
 
 API Base URL: `https://my.reflex.rip/api/v1`
 
