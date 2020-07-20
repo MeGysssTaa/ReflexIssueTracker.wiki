@@ -23,6 +23,8 @@ For this reason **it is strongly recommended** to **notify your players** about 
 
 At the moment, we let this check detect **AlphaAntiLeak installation**. Although AAL is generally just a Java application protection service ("anti-leak"), sadly, *most (nearly all)* of the applications protected by it are **Minecraft hacked clients**. One of the most popular non-cheating applications distributed through AAL is **Lunar Client**, and, at the moment, you have to tell your players to delete it (or move it in a different folder) to play on your server if you want to enable the client checking feature. We believe detecting tens of AAL-hosted hacked clients worths blocking a single *"legit-modded"* one.
 
+> **UPDATE:** as of **Reflex 10.14-3**, there is a configuration option `allow_aal`. If you have many players using Lunar, make sure to set it to `true` to disable AlphAntiLeak installation detection!
+
 
 ## Enabling
 
