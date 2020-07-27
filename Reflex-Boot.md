@@ -27,7 +27,7 @@ If you're running an **1.14+ server __OR__ PaperSpigot**, please **[install "Pap
 
 ### Step 4
 
-You will see a big "welcome" message starting with *"If this is the first time you are installing Reflex Boot*". Now you need to find out your **SpigotMC user ID**. You can do so by logging into your SpigotMC account — https://spigotmc.com/
+You will see a big "welcome" message starting with *"If this is the first time you are installing Reflex Boot*". Now you need to find out your **SpigotMC user ID**. You can do so by logging into your SpigotMC account — https://spigotmc.org/
 
 ![](https://blob.sx/6gih)
 
