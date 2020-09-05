@@ -40,7 +40,7 @@ And then opening **your profile page**. Your **ID** can be found in the browser 
 Run command **`rboot <'eu'/'usa_china'> <id> <key>`** in your server **console**:
 
 * the first parameter is the name of the download server you wish to use. Use **`eu`** if your server is close to **Europe**, or **`usa_china`** if your server is either close to **the USA** or **is in China** — it has **direct China routing**;
-* the second parameter (`<id>`) is your **SpigotMC user ID**. Insert the number you got in **[step 2](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-Boot#step-2)**;
+* the second parameter (`<id>`) is your **SpigotMC user ID**. Insert the number you got in **[step 4](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-Boot#step-2)**;
 * the third parameter (`<key>`) is your personal **Moonlight key** — the one you got right after purchasing **Moonlight**.
 
 ### Step 6
