@@ -1,6 +1,11 @@
 > ## [What is Reflex Boot?](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-Boot)
 
 
+## 2.4.0
+* Reflex Boot commands are now hidden from players by default.
+* Fixed several typos and minor issues.
+
+
 ## 2.3.0
 * Added command **`rupdate`**, that reloads Reflex Boot configuration and forces an immediate check for updates on the selected branch. That is, **you no longer have to restart your server to switch updates branches** — just edit config.yml and run this command, and Reflex Boot will update everything for you! *(You still have to restart the server after updates, though).*
 * The `shutdown_on_update` feature will now only shut your server down if it has just started. Your server will no longer be stopped by Reflex Boot on scheduled updates.
