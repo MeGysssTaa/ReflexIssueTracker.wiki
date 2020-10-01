@@ -43,6 +43,8 @@ Run command **`rboot <'eu'/'usa_china'> <id> <key>`** in your server **console**
 * the second parameter (`<id>`) is your **SpigotMC user ID**. Insert the number you got in **[step 4](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-Boot#step-2)**;
 * the third parameter (`<key>`) is your personal **Moonlight key** — the one you got right after purchasing **Moonlight**.
 
+> **Make sure to omit `'`, `<`, and `>`! Example:** if you'd like to use the *European* server, your Spigot user ID is *12345*, and your Moonlight key is *abcde*, then the command to run is: `rboot eu 12345 abcde`
+
 ### Step 6
 
 Give Reflex Boot **up to a few minutes** to install and setup everything for you. If everything went right, a message starting with *"Successfully downloaded and installed Reflex"* will be displayed. **You can now restart your server and enjoy the latest version of Reflex!**
