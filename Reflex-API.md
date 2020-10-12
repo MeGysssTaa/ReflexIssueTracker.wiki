@@ -46,7 +46,7 @@ repositories {
 }
 
 dependencies {
-    implementation group: 'rip.reflex', name: 'ReflexAPI', version: '7'
+    compileOnly group: 'rip.reflex', name: 'ReflexAPI', version: '7'
 }
 ```
 
