@@ -1,0 +1,1 @@
+# Reporting bugs was never this simple
