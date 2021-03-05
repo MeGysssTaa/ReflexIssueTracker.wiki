@@ -1,1 +1,31 @@
 # Reporting bugs was never this simple
+
+Reporting anticheat misdetections is usually really complicated because users have to gather all of the debug information and anticheat logs manually, then wait for them to upload, wait for anticheat developers to read them... and all this just to hear "please do some more logs". *Annoying, indeed.*
+
+**Struggle no more!** Reflex `11.0-1U-65da7ed` introduced the system of **cloud logs**, which makes communication between you, the user, and us, the devs, a lot easier by basically *copying Reflex logs from your server to ours.* 
+
+
+# Usage
+
+All you need to enable this feature is to open `config.yml`, set `cloud_verbose` to `true`, and **restart your server**. That's it. Now, if you'll want to report a false positive or a bypass, you won't have to search anything in your Reflex logs or send them to us manually — we can view them on our own! Logs are automatically synchronized every 10-30 minutes, but if you need help urgently, you can force synchronization with `/reflex debug`. *(By the way, don't forget to provide the output of this command when reporting anything!)*
+
+
+# Privacy & Limitations
+
+* When enabled, the **cloud logs** feature duplicates what's printed in **Reflex** logs to the development servers.
+* Your **server** logs, or any data other than **Reflex logs** (you can find them locally under `.../plugins/Reflex/logs/`), **ARE NOT** uploaded anywhere. Reflex logs may contain:
+  * messages of type *"Somebody (name censored) joined the server (MC version: ..., client locale: ...)"*;
+  * messages of type *"Somebody's (name censored) client brand is ..."*;
+  * active checks' verbose (detailed information about players' violations, with player names censored);
+  * anything that Reflex prints in your server console (e.g. *"INFO: Full startup took 8.38 seconds"*), **except for** error/exception stacktraces (those big messages with a lot of lines starting with *"at ..."*).
+* Before Reflex logs are uploaded, all **player names** and **kick commands** (or any other **commands** executed through Reflex configuration) are **censored**. That is, we **CANNOT** identify anybody on your server and/or create any associations with other people using the **cloud logs** feature.
+* Old ("inactive") cloud logs are periodically auto-deleted. 
+* You may request us to provide you all the logs associated with your server that are stored on our servers. You may also request us to delete them.
+* Logs are limited by size. When your server exceeds the maximum log size capacity, old lines are deleted, and new lines are inserted in place of them. That is, what we basically have on our servers is the last `N` lines of the Reflex logs on your server.
+* **[Moonlight users](https://g.reflex.rip/moonlight)** can save much bigger logs than others (their maximum capacity is a lot higher).
+* Cloud logs are associated with your **server IP**. If you are running Reflex on several machines (VPS/VDS) with different IP addresses, then each machine (VPS/VDS) will have an **own** cloud log file. There is a restriction on the maximum number of cloud log files per user.
+
+
+# Not really getting something?
+
+We're always here to help! If you have any questions, make sure to ask them, for example, **[in our Discord](https://g.reflex.rip/discord)**!.
