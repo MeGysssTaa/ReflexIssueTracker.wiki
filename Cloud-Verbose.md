@@ -24,6 +24,7 @@ All you need to enable this feature is to open `config.yml`, set `cloud_verbose`
 * Logs are limited by size. When your server exceeds the maximum log size capacity, old lines are deleted, and new lines are inserted in place of them. That is, what we basically have on our servers is the last `N` lines of the Reflex logs on your server.
 * **[Moonlight users](https://g.reflex.rip/moonlight)** can save much bigger logs than others (their maximum capacity is a lot higher).
 * Cloud logs are associated with your **server IP**. If you are running Reflex on several machines (VPS/VDS) with different IP addresses, then each machine (VPS/VDS) will have an **own** cloud log file. There is a restriction on the maximum number of cloud log files per user.
+* Unless required by law, we **NEVER** share your cloud logs with third-parties. The logs are securely stored on our servers and are **NEVER** processed with/by any online tools.
 
 
 # Not really getting something?
