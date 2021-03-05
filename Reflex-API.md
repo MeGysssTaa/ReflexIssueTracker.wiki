@@ -1,4 +1,4 @@
-> This documentation is written for Reflex public API version __**7**__
+> This documentation is written for Reflex public API version __**8**__
 
 > *[Click to head to the API changelogs page...](https://github.com/MeGysssTaa/ReflexIssueTracker/wiki/Reflex-API-Changelogs)*
 
@@ -29,7 +29,7 @@ There are often situations when one may want to somehow interact with an applica
     <dependency>
         <groupId>rip.reflex</groupId>
         <artifactId>ReflexAPI</artifactId>
-        <version>7</version>
+        <version>8</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -46,7 +46,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly group: 'rip.reflex', name: 'ReflexAPI', version: '7'
+    compileOnly group: 'rip.reflex', name: 'ReflexAPI', version: '8'
 }
 ```
 
@@ -143,6 +143,8 @@ Called when **any check runs, __no matter the result__**. This means that the ev
 
 `Cheat getCheat()` - Returns the check ran.
 
+`String getComponent()` - Returns the exact name of the component (subcheck) of the check ran.
+
 `String getViolationId()` - Returns the ID of this **check**, even if it is passed (named "violation" for historical reasons). Format (RegEx): `^#[0-9A-Z]{8}$`, i.e. 8 randomly generated chars (either digits from 0 to 9 or uppercase latin letters) with a preceding `#` symbol.
 
 `CheckResult getResult()` - Returns the result of this check.
@@ -163,6 +165,8 @@ Called when a player fails a check and reaches one of the numbers of violations 
 `Player getPlayer()` - Returns the player command is executed against.
 
 `Cheat getCheat()` - Returns the check failed.
+
+`String getComponent()` - Returns the exact name of the component (subcheck) of the check failed.
 
 `String getViolationId()` - Returns the ID of this **check**, same as in the corresponding preceding ReflexCheckEvent. Format (RegEx): `^#[0-9A-Z]{8}$`, i.e. 8 randomly generated chars (either digits from 0 to 9 or uppercase latin letters) with a preceding `#` symbol.
 
