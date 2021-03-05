@@ -2,7 +2,7 @@
 
 Reporting anticheat misdetections is usually really complicated because users have to gather all of the debug information and anticheat logs manually, then wait for them to upload, wait for anticheat developers to read them... and all this just to hear "please do some more logs". *Annoying, indeed.*
 
-**Struggle no more!** Reflex `11.0-1U-65da7ed` introduced the system of **cloud logs**, which makes communication between you, the user, and us, the devs, a lot easier by basically *copying Reflex logs from your server to ours.* 
+**Struggle no more!** Reflex **11.0-1U-65da7ed** introduced the system of **cloud logs**, which makes communication between you, the user, and us, the devs, a lot easier by basically *copying Reflex logs from your server to ours.* 
 
 
 # Usage
