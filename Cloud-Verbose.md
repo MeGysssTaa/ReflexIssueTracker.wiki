@@ -19,6 +19,7 @@ All you need to enable this feature is to open `config.yml`, set `cloud_verbose`
   * active checks' verbose (detailed information about players' violations, with player names censored);
   * anything that Reflex prints in your server console (e.g. *"INFO: Full startup took 8.38 seconds"*), **except for** error/exception stacktraces (those big messages with a lot of lines starting with *"at ..."*).
 * Before Reflex logs are uploaded, all **player names** and **kick commands** (or any other **commands** executed through Reflex configuration) are **censored**. That is, we **CANNOT** identify anybody on your server and/or create any associations with other people using the **cloud verbose** feature.
+* Reflex logs are uploaded to cloud even if you disable local log files creation (**make_logs** in **config.yml**).
 * Old ("inactive") cloud logs are periodically auto-deleted. 
 * If you disable the **cloud verbose** feature after enabling it once, the existing cloud logs associated with your servers **WILL NOT** be deleted. However, new logs will **STOP** being uploaded to our servers.
 * You may request us to provide you all the logs associated with your server that are stored on our servers. You may also request us to delete them.
