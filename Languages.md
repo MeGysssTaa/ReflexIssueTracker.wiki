@@ -19,6 +19,7 @@ This page lists all the publicly available variations of Reflex's default, `Mode
 * Norwegian **(NO)**
 * Italian **(IT)**
 * Croatian/Serbian/Hungarian **(HR)**
+* French **(FR)**
 
 
 # How to change Reflex's language?
