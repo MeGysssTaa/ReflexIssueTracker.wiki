@@ -42,8 +42,6 @@ For more detailed info about what each component does and how it works, see [Ref
 
 **`ka.clk`** — Checks for unnatural clicks, detects some "clicking-related" cheats/mouse-extensions/mods.
 
-(disabled by default) ~~**`ka.drn`** — **[LEGACY — REPLACED WITH `ka.hbx`]** Forces players to look at their target properly when attacking.~~
-
 **`ka.fts`** — Detects multiaura (forbids to attack more than one entity at a time).
 
 **`ka.ffd`** — Places many invisible and one visible ("live") "bots" (fake players) near players during combat. Weeds out many old and/or bad hacked clients without a proper AntiBot.
