@@ -16,7 +16,7 @@ killaura:
 # Available components
 The best way to see what you want to toggle is to look at Reflex's verbose messages. They all contain a `comp: NAME` part close to the end of them, where `NAME` is the name of the component that caused the flag. Here we'll also provide the full list of components Reflex has, with some short information regarding each of them. The `[LEGACY]` tag means that the component is outdated and will be removed in the future.
 
-_This list is based on release **10.13-1-fe75a15**. Other versions' lists may differ._
+_This list is based on release **11.3-5-27732ae**. Other versions' lists may differ._
 
 For more detailed info about what each component does and how it works, see [Reflex advanced configuration file](https://github.com/MeGysssTaa/ReflexIssueTracker/blob/master/advcfg.yml).
 
@@ -48,19 +48,15 @@ For more detailed info about what each component does and how it works, see [Ref
 
 **`ka.ffd`** — Places many invisible and one visible ("live") "bots" (fake players) near players during combat. Weeds out many old and/or bad hacked clients without a proper AntiBot.
 
-**`ka.fe`** — Assists `ka.ffd` and hardens the creation of a proper AntiBot by spawning invisible bots like `ka.ffd`, but which should be hit by legit players.
-
 **`ka.heu`** — Collects combat behavior data of a player for a quite long period of time, then passes it to a pre-trained neural network that tells whether the player is cheating or not, and how likely. Detects most killaura and aimbot cheats.
-
-**`ka.hbx`** — Ensures that the player's victim is reachable and can be attacked. Combines "reach" and "angle/direction" checks in one.
 
 **`ka.imp`** — Detects normally impossible hits (e.g. when blocking, eating, or sleeping).
 
 **`ka.pts`** — Checks player's movement direction during combat.
 
-**`ka.ra`** — Combines several techniques to detect KillAuras that give cheaters significant advantage.
+**`ka.ray`** — Raycasts players' attacks to ensure they are mechanically valid, thus acting as a combination of Reach+Angle (Hitbox), Block Raytrace and Entity Raytrace checks (uses packet NPCs for the latter).
 
-**`ka.rh`** — **[LEGACY — REPLACED WITH `ka.hbx`]** Ensures that the player's target is within the legit attack range.
+**`ka.ra`** — Combines several techniques to detect KillAuras that give cheaters significant advantage.
 
 **`ka.pod`** — Checks raw packet order and delay during combat.
 
