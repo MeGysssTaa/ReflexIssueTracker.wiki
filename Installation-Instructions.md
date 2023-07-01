@@ -14,11 +14,11 @@ In most cases, you can just use **[the free Reflex Boot installer which you can 
 
 Sometimes, some required components may fail to install automatically. In such cases, please download and install them in your `plugins/` directory manually before running **Reflex Boot**:
 
-1. [ProtocolLib][plib] — always required
+1. **[ProtocolLib][plib]** — always required
 
-2. [MoonlightLibs][moonlight] — always required
+2. **[MoonlightLibs][moonlight]** — always required
 
-3. [LibsForPaperAnd114][paper] — required if **either** a) you are using *PaperSpigot*, or b) you are running *any* Minecraft server *newer than 1.13.x*
+3. **[LibsForPaperAnd114][paper]** — required if **either** a) you are using *PaperSpigot*, or b) you are running *any* Minecraft server *newer than 1.13.x*
 
 After satisfying all of the above requirements, please try installing and running **Reflex Boot** again.
 
